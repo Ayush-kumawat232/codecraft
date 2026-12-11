@@ -1,11 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <title>Document</title>
+
+    <style>
+        body{
+             font-family: "Inter", sans-serif;
+        }
+        h1,h2,h3,h4,h5,h6{
+             font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+        }
+    </style>
 </head>
+
 <body>
-    
+    <header class="bg-white w-full shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-3 font-normal text-base md:text-[18px] lg:text-lg">
+        
+        <!-- Logo Section -->
+        <a href="#" class="header-left flex items-center gap-2">
+            <!-- Jab image toh w-8 h-8 -->
+            <!-- <img src="logo.png" alt="Jaipur Dev Logo" class="w-8 h-8 object-contain"> -->
+            <p class="text-[#0B2545] text-xl sm:text-2xl font-bold">Jaipur Dev</p>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="header-center text-[#0B2545] hidden lg:flex items-center gap-7 font-medium">
+            <a href="#" class="hover:text-[#F5A623] transition-colors">Home</a>
+            <a href="#" class="hover:text-[#F5A623] transition-colors">Programs</a>
+            <a href="#" class="hover:text-[#F5A623] transition-colors">Lab Gallery</a>
+            <a href="#" class="hover:text-[#F5A623] transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Side: CTA Button + Mobile Menu Button -->
+        <div class="header-right flex items-center gap-3">
+            <button class="bg-[#F5A623] hover:bg-[#e09516] text-[#0B2545] font-semibold text-xs sm:text-sm md:text-base py-2 px-3 sm:px-4 rounded-lg transition-colors cursor-pointer">
+                Book Free Counselling
+            </button>
+
+            <!-- Mobile Hamburger Icon (Sirf mobile/tablet par dikhega) -->
+            <button class="lg:hidden text-[#0B2545] p-2 rounded-md hover:bg-gray-100" aria-label="Open Menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+    </div>
+</header>
+
+<!-- Main section start -->
+<main>
+    <section class="hero bg-[#0C2845]">
+        <div class="hero-contenar max-w-7xl h-[100px] mx-auto">
+            <div class="hero-left">
+                <p class="bg-[#1DA391] text-[#0B2545] font-semibold inline-block px-3 py-2 rounded-4xl">ADMISSIONS OPEN FOR SPRING COHORT</p>
+            </div>
+        </div>
+    </section>
+</main>
+
 </body>
+
 </html>
