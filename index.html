@@ -32,6 +32,8 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
+
+    
     <style>
       body {
         font-family: "Inter", sans-serif;
@@ -48,7 +50,8 @@
       }
     </style>
   </head>
-  <body class="bg-gray-50">
+  <body> 
+    <!-- bg-gray-50 -->
     <!-- This is the start of Header -->
     <header class="bg-white w-full shadow-sm sticky top-0 z-50">
       <!-- The left side of Header -->
@@ -196,9 +199,11 @@
       </section>
 
 
+
+      <!-- mentorship-programs section start+ -->
       <section class="mentorship-programs bg-white">
 
-        <div class="mentorship-mani-div max-w-7xl mx-auto">
+        <div class="mentorship-mani-div max-w-7xl mx-auto px-4 lg:px-0">
           <p class="text-center text-gray-700 font-semibold pt-10">Choose your program</p>
 <h2 class="text-center font-semibold text-3xl">Mentorship Programs</h2>
 
@@ -209,13 +214,81 @@
       <button id="digital-m"class="transition-colors hidden lg:block duration-300 ease-in-out hover:bg-[#F5A623] hover:border-transparent border border-black  hover:text-[#0B2545] font-semibold text-sm md:text-base py-3 px-6 rounded-lg transition-colors cursor-pointer" >Digital Marketing</button>
       </div>
 
+<!-- ===== Mentorship / Course Card Section ===== -->
+<!-- shadow-lg: box shadow | bg-white: shadow ke liye clean background | -->
+<div class="mentorship max-w-5xl mx-auto flex flex-col lg:flex-row gap-5 p-5 rounded-[8px] bg-white shadow-lg shadow-[#0C2845] my-[20px]">
 
-      <div class="mentorship max-w-5xl mx-auto flex aspect-4/3 pt-5" >
-        <img src="images/displya.png" alt="full-stack-image" class="w-[60%] h-[70%] object-cover">
-        <div class="mentorship-content"><h2 ><a href="#" class="text-center font-semibold text-3xl rounded-[8px] ">Full Stack Development Course with Ai Engineering</a></h2>
-        <p class="text-center text-gray-700 font-semibold pt-10">Become a job-ready developer who can build, deploy and scale modern web applications.</p> </div>
+  <!-- Left side: Course image -->
+  <img src="images/displya.png" alt="full-stack-image" class="w-full lg:w-[60%] h-auto lg:self-start object-cover rounded-[8px]">
+
+  <!-- Right side: Course content -->
+  <div class="mentorship-content py-5 w-full lg:w-[40%]">
+
+    <!-- "Ai powered" tag/badge -->
+    <p><a href="#" class="bg-[#F5A623] text-[#0B2545] text-xs sm:text-sm font-semibold tracking-wide inline-block px-3.5 py-1.5 rounded-full mb-[10px]">Ai powered</a></p>
+
+    <!-- Course heading -->
+    <h2><a href="#" class="text-center font-semibold text-2xl sm:text-3xl">Full Stack Development Course with Ai Engineering</a></h2>
+
+    <!-- Short description -->
+    <p class="text-gray-700 font-semibold pt-2">Become a job-ready developer who can build, deploy and scale modern web applications.</p>
+
+    <!-- Khali container (future content ke liye) -->
+    <div class="multiple-content flex flex-wrap gap-2 mt-[30px]"></div>
+
+    <!-- Feature pill 1 -->
+    <div class="flex gap-2 items-center justify-center bg-gray-300 inline-block py-1 px-3 rounded-[30px] mt-[20px]">
+      <p class="flex items-center inline-block justify-center text-blac font-semibold"><a href="#"><i class="fa-brands fa-openai text-[#1DA391] flex items-center text-xl"></i>Ai-Powered curriculum</a></p>
+    </div>
+
+    <!-- Feature pill 2 -->
+    <div class="flex gap-2 items-center justify-center bg-gray-300 inline-block py-1 px-3 rounded-[30px] mt-[20px]">
+      <p class="flex items-center inline-block justify-center text-blac font-semibold"><a href="#"><i class="fa-regular fa-file-lines text-[#1DA391] flex items-center text-xl"></i>Real world case studies </a></p>
+    </div>
+
+    <!-- Feature pill 3 -->
+    <div class="flex gap-2 items-center justify-center bg-gray-300 inline-block py-1 px-3 rounded-[30px] mt-[20px]">
+      <p class="flex items-center inline-block justify-center text-blac font-semibold"><a href="#"><i class="fa-regular fa-thumbs-up text-[#1DA391] flex items-center text-xl"></i>100% Placement Assistance</a></p>
+    </div>
+
+
+
+
+
+<div class="flex flex-col items-start gap-4 bg-transparent mt-[10px]">
+
+  <!-- Main div: border ke saath, andar 2 div -->
+  <div class="flex items-center border border-gray-400 rounded-xl bg-transparent">
+
+    <!-- 1st div: calendar icon + duration -->
+    <div class="flex items-center gap-2 px-6 py-3">
+      <svg class="w-6 h-6 text-blue-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="18" rx="2"/>
+        <path d="M16 2v4M8 2v4M3 10h18"/>
+      </svg>
+      <p class="font-medium">30 weeks duration</p>
+    </div>
+
+    <!-- 2nd div: money icon + average salary (beech me line border-l se) -->
+    <div class="flex items-center gap-2 px-6 py-3 self-stretch border-l border-gray-400">
+      <svg class="w-6 h-6 text-green-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M15 8.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 3 6 1.6 6 4.6 0 1.3-1.3 2.2-3 2.2-1.4 0-2.5-.5-3-1.5M12 5.5V7m0 10v1.5"/>
+      </svg>
+      <div class="flex flex-col">
+        <p class="text-xs opacity-70">Average salary</p>
+        <p class="font-medium">12 LPA</p>
       </div>
-      </div>
+    </div>
+
+  </div>
+
+  <!-- Div ke bahar button -->
+  <button class="bg-transparent hover:bg-[#1DA391] text-[#1DA391] hover:text-[#0B2545] border border-[#1DA391] font-semibold text-sm md:text-base py-3 px-6 rounded-lg transition-colors cursor-pointer">
+    Learn More
+  </button>
+
+</div>
       </section>
 
       <!-- about-us section started -->
@@ -422,6 +495,177 @@
                 Learn More
               </button>
 </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- F&Q SECTION -->
+<section class="f&q mt-[10px]">
+  <div class="f&q-contenar max-w-7xl mx-auto shadow-sm rounded-[8px] shadow-[#0C2845] py-[40px] ">
+
+    <!-- f&q header statrt -->
+    <div class="f&q-head">
+      <p class="text-center text-gray-700 font-semibold">
+      FAQ / FREQUENTLY ASKED QUESTIONS
+    </p>
+    <h2 class="text-center font-semibold text-3xl text-black">
+      Frequently Asked Questions
+    </h2>
+    </div>
+
+    <div class="questions-container max-w-7xl mx-auto flex flex-col gap-4 mt-[20px] ">
+      <!-- Question 1  -->
+    <div class="ques w-[80%] mx-auto flex flex-col  text-xl md:text-2xl shadow-md py-2 shadow-black rounded-[5px] px-[10px] cursor-pointer  transition-transform duration-300 ease-in-out hover:scale-105"><p class="flex flex-wrap justify-between">Q: Do I need prior coding experience?<i class="fa-solid fa-plus hidden lg:block"></i> </p>
+      <p class=" text-lg md:text-lg text-gray-700 font-semibold bsolute ">Ans:- No, we start from absolute HTML/CSS fundamentals.</p>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="ques w-[80%] mx-auto flex flex-wrap justify-between text-xl md:text-2xl shadow-md py-2 shadow-black items-center rounded-[5px] px-[10px] cursor-pointer transition-transform duration-300 ease-in-out hover:scale-105 ">Q: Do I need prior coding experience?<i class="fa-solid fa-plus hidden lg:block"></i></div>
+
+    <!-- Question 3 -->
+    <div class="ques w-[80%] mx-auto flex flex-wrap justify-between text-xl md:text-2xl shadow-md py-2 shadow-black items-center rounded-[5px] px-[10px] cursor-pointer transition-transform duration-300 ease-in-out hover:scale-105 ">Q: Do I need prior coding experience?<i class="fa-solid fa-plus hidden lg:block"></i></div>
+
+    <!-- Question 4 -->
+    <div class="ques w-[80%] mx-auto flex flex-wrap justify-between text-xl md:text-2xl shadow-md py-2 shadow-black items-center rounded-[5px] px-[10px] cursor-pointer transition-transform duration-300 ease-in-out hover:scale-105 ">Q: Do I need prior coding experience?<i class="fa-solid fa-plus hidden lg:block"></i></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- REVIEWS & TESTIMONIALS section start  -->
+<section class="review-section mt-[50px] bg-gray-50">
+  <div class="review-contenar py-[20px]"> <div class="review-head"><p class="text-center text-gray-700 font-semibold">
+      REVIEWS & TESTIMONIALS
+    </p>
+    <h2 class="text-center font-semibold text-3xl text-black">
+      What Our Learners Say
+    </h2></div>
+
+    <div class="reviews grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-between gap-5 mx-auto px-[40px] mt-[10px] max-w-7xl">
+      <!-- Review-1 card -->
+      <div class="review-card1 flex flex-col items-start gap-3 border border-black rounded-[8px] p-4">
+  
+  <!-- Div 1: Profile Image, Heading aur Paragraph -->
+  <div class="flex items-center gap-3 w-full">
+    <img 
+      src="images/images (1).jpg" 
+      alt="Aman-Singh-pic" 
+      class="w-12 h-12 rounded-full object-cover shrink-0"
+    />
+    <div class="review-card1-contant flex flex-col">
+      <h3 class="text-sm md:text-base font-semibold text-black dark:text-white leading-tight">
+        Priya Mehta —
+      </h3>
+      <p class="text-xs md:text-sm text-gray-600">
+        MCA Aspirant, Tonk Road
+      </p>
+    </div>
+  </div>
+
+  <!-- Div 2: Star Rating Image -->
+  <div class="star-rating">
+    <img 
+      src="images/Glossy 4.5-Star Rating Graphic.png" 
+      alt="star-rating" 
+      class="h-5 w-auto object-contain"
+    />
+
+    <p class="text-xs md:text-sm">
+        "No theoretical fluff. We built and deployed real apps on Vercel & GitHub."
+      </p>
+  </div>
+
+</div>
+
+
+      <!-- Review-2 card  -->
+     <div class="review-card1 flex flex-col items-start gap-3 border border-black rounded-[8px] p-4">
+  
+  <!-- Div 1: Profile Image, Heading aur Paragraph -->
+  <div class="flex items-center gap-3 w-full">
+    <img 
+      src="images/images.jpg" 
+      alt="Aman-Singh-pic" 
+      class="w-12 h-12 rounded-full object-cover shrink-0"
+    />
+    <div class="review-card1-contant flex flex-col">
+      <h3 class="text-sm md:text-base font-semibold text-black dark:text-white leading-tight">
+        Rahul Sharma —
+      </h3>
+      <p class="text-xs md:text-sm text-gray-600">
+        BCA Student, Jaipu
+      </p>
+    </div>
+  </div>
+
+  <!-- Div 2: Star Rating Image -->
+  <div class="star-rating">
+    <img 
+      src="images/Glossy 4.5-Star Rating Graphic.png" 
+      alt="star-rating" 
+      class="h-5 w-auto object-contain"
+    />
+
+    <p class="text-xs md:text-sm">
+        "The 1-on-1 mentoring made coding easy, Mentors sat with me till the code was running."
+      </p>
+  </div>
+
+</div>
+
+
+
+      <!-- Review-3 card  -->
+    <div class="review-card1 flex flex-col items-start gap-3 border border-black rounded-[8px] p-4">
+  
+  <!-- Div 1: Profile Image, Heading aur Paragraph -->
+  <div class="flex items-center gap-3 w-full">
+    <img 
+      src="images/profile-picture.jpeg" 
+      alt="Aman-Singh-pic" 
+      class="w-12 h-12 rounded-full object-cover shrink-0"
+    />
+    <div class="review-card1-contant flex flex-col">
+      <h3 class="text-sm md:text-base font-semibold text-black dark:text-white leading-tight">
+        Aman Singh —
+      </h3>
+      <p class="text-xs md:text-sm text-gray-600">
+        Software Engineer, Jaipur
+      </p>
+    </div>
+  </div>
+
+  <!-- Div 2: Star Rating Image -->
+  <div class="star-rating">
+    <img 
+      src="images/Glossy Golden Five-Star Rating.png" 
+      alt="star-rating" 
+      class="h-5 w-auto object-contain"
+    />
+
+    <p class="text-xs md:text-sm">
+        "Small batch of 15 meant daily doubt solving. Helped me land my first software role."
+      </p>
+  </div>
+
+</div>
+
+    </div>
+
+
+
+    <!-- cta section-div & production-app section div -->
+    <div id=""cta class="production-app bg-[#0C2845] max-w-7xl mx-auto flex flex-col px-10 py-5 mt-[40px] rounded-[8px] shadow-lg cursor-pointer transition-transform duration-300 ease-in-out hover:scale-101 shadow-black ">
+     <div class="flex justify-between items-center"> <h2 class=" !font-['Space_Grotesk',sans-serif] text-base md:text-lg lg:text-2xl font-bold text-black text-white " >Ready to Build Your First Production App?</h2> <img src="images/Glossy Golden Five-Star Rating.png" alt="star-rating" class="h-6 w-auto object-contain"> </div>
+      <p class="text-sm md:text-lg  text-gray-300" >Admissions open for next 15-student cohort. Visit our Gopalpura lab or request a call.</p>
+
+      <button
+                class="production-app-btn bg-[#F5A623] hover:bg-[#e09516] text-[#0B2545] mt-[20px] lg:w-[30%] font-semibold text-sm md:text-base py-3 px-6 rounded-lg transition-colors cursor-pointer"
+              >
+                Book Free Counselling Session <i class="fa-solid fa-arrow-right"></i>
+              </button>
     </div>
   </div>
 </section>
