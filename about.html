@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jaipur Dev | Software Engineering Lab</title>
+
+    <!-- Tailwind CSS (lets us style using class names) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font Awesome: gives the "fa-..." icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" />
+    <!-- Devicon: gives the "devicon-..." tech logos (this line was missing!) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Space+Grotesk:wght@300..700&family=Poppins:wght@400;600;700&display=swap" />
+
+    <style>
+      body { font-family: "Inter", sans-serif; }
+      h1, h3 { font-family: "Space Grotesk", sans-serif; }
+      h2, h4, h5, h6 { font-family: "Poppins", sans-serif; }
+    </style>
+  </head>
+  <body>
+    <!-- ================= HEADER ================= -->
+    <!-- sticky top-0 = header stays at the top while scrolling -->
+    <header class="bg-white w-full shadow-sm sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto flex justify-between items-center gap-3 px-4 h-16 md:h-20 text-base lg:text-lg">
+        <!-- Left: logo -->
+        <a href="index.html" class="flex items-center shrink-0">
+          <img src="images/logo-without-name.png" alt="coching-logo" class="h-12 sm:h-14 md:h-[72px] w-auto max-w-[150px] sm:max-w-[220px] object-contain" />
+          <p class="text-2xl font-bold text-[#0C2845]">Code<span class="text-[#D9820B]">Craft</span></p>
+        </a>
+
+        <!-- Middle: links (hidden on small screens, shown from "lg" size) -->
+        <nav class="text-[#0B2545] hidden lg:flex items-center gap-7 font-medium">
+          <a href="index.html" class="hover:text-[#F5A623] transition-colors">Home</a>
+          <a href="about.html" class="text-[#F5A623]">Programs</a>
+          <a href="#" class="hover:text-[#F5A623] transition-colors">Lab Gallery</a>
+          <a href="#" class="hover:text-[#F5A623] transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right: button and menu icon -->
+        <div class="flex items-center gap-3">
+          <button class="bg-[#F5A623] hover:bg-[#e09516] text-[#0B2545] font-semibold text-xs sm:text-sm md:text-base py-2 px-3 sm:px-4 rounded-lg transition-colors cursor-pointer">Book Free Counselling</button>
+          <button class="header-btn lg:hidden text-[#0B2545] p-2 rounded-md hover:bg-gray-100" aria-label="Open Menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= SECTION 1: HERO ================= -->
+    <section id="program-hero" class="bg-[#0C2845] pt-12 pb-28 sm:pb-32 lg:pt-16 lg:pb-40 px-4">
+      <div class="max-w-5xl mx-auto flex flex-col items-center text-center">
+        <p class="bg-[#F5A623] text-[#0B2545] text-xs sm:text-sm font-semibold tracking-wide px-3.5 py-1.5 rounded-full">OUR MENTORSHIP PROGRAMS</p>
+        <h1 class="text-white mt-4 text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight max-w-3xl">Transform Your Future: Master Production-Ready Software Engineering.</h1>
+        <p class="text-gray-300 mt-4 text-sm sm:text-base lg:text-lg max-w-xl">Rigorous, lab-based mentorship programs designed to get you hired. Build real software systems with daily 1-on-1 code reviews in Jaipur.</p>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: FEATURE CARD ================= -->
+    <!-- negative margin (-mt) pulls this card up over the blue section -->
+    <section class="px-4 -mt-20 sm:-mt-24 lg:-mt-28 pb-12 relative z-10">
+      <div class="max-w-5xl mx-auto bg-white flex flex-col lg:flex-row items-stretch gap-6 lg:gap-8 shadow-xl shadow-slate-900/20 hover:shadow-[#F5A623]/25 p-4 sm:p-6 lg:p-8 rounded-xl border-t-4 border-[#F5A623] transition-shadow duration-300">
+        <!-- Image side -->
+        <div class="w-full lg:w-[45%] shrink-0">
+          <img src="images/programs-hero-img.png" alt="Full Stack Development with MERN Stack and AI" class="w-full h-56 sm:h-72 lg:h-full object-cover rounded-lg shadow-md" />
+        </div>
+        <!-- Text side -->
+        <div class="w-full lg:w-[55%] flex flex-col justify-center">
+          <h2 class="font-bold text-xl sm:text-2xl lg:text-3xl text-[#0C2845] leading-snug">Full Stack Development With <span class="text-[#D9820B]">MERN Stack &amp; AI</span></h2>
+          <p class="text-slate-600 mt-3 leading-relaxed text-sm sm:text-base">Master MongoDB, Express, React, Node.js, and GenAI to build, deploy, and scale production-ready applications.</p>
+          <ul class="mt-4 list-disc pl-5 space-y-2 text-sm sm:text-base font-medium text-[#0C2845]">
+            <li>100% Practical Learning</li>
+            <li>15 Students Batch Limit</li>
+            <li>Dedicated Physical Lab in Jaipur</li>
+          </ul>
+          <div class="mt-6">
+            <button class="w-full sm:w-auto bg-[#F5A623] hover:bg-[#e09516] text-[#0B2545] font-semibold text-sm sm:text-base py-3 px-6 rounded-lg transition-colors cursor-pointer">Apply for Next Batch <i class="fa-solid fa-arrow-right ml-1"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 3: PROGRAM CARDS ================= -->
+    <!-- The grid background is drawn with CSS, so no image file is needed:
+         first gradient = vertical lines, second = horizontal lines,
+         48px = size of one box, 0.2 = how dark the lines are -->
+  <section
+  id="program-cards"
+  class="bg-[#FFECAF] px-4 py-14 sm:px-8"
+  style="background-image:
+           linear-gradient(to right, rgba(217,130,11,0.2) 2px, transparent 2px),
+           linear-gradient(to bottom, rgba(217,130,11,0.2) 2px, transparent 2px);
+         background-size: 48px 48px;"
+>
+      <div class="mx-auto max-w-5xl">
+        <!-- Section heading -->
+        <div class="mb-10 text-center">
+          <p class="text-center text-slate-700 font-semibold ">OUR PROGRAMS</p>
+          <h2 class="mt-2 text-3xl font-bold text-slate-900">Choose Your Mentorship Path</h2>
+        </div>
+
+        <!-- 1 column on phones, 3 columns on large screens -->
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
+
+        <!-- ========== CARD 1 ========== -->
+        <!-- flex flex-col = stack everything top to bottom. hover:-translate-y-1 = lift on mouse over -->
+        <article class="flex flex-col rounded-2xl border border-amber-200 bg-white p-5 shadow-lg transition hover:-translate-y-1 hover:shadow-xl">
+          <!-- Small badge -->
+          <p class="self-start rounded-full bg-amber-100 px-3 py-1 text-xs text-slate-700">Flagship &bull; 30 weeks &bull; Offline lab</p>
+          <!-- Course name and short description -->
+          <h3 class="mt-3 text-lg font-bold text-slate-900">Full Stack Development with AI Engineering</h3>
+          <p class="mt-2 text-sm text-slate-600">Build modern web applications with React, Node.js and generative AI.</p>
+
+          <!-- Technology icons: grid-cols-4 = 4 icons in each row -->
+          <ul class="mt-4 grid grid-cols-4 gap-2">
+            <!-- HTML/CSS -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-html5-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">HTML/CSS</span>
+            </li>
+            <!-- JS -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-javascript-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">JS</span>
+            </li>
+            <!-- React -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-react-original colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">React</span>
+            </li>
+            <!-- Node.js -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-nodejs-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Node.js</span>
+            </li>
+            <!-- Express -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-express-original text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Express</span>
+            </li>
+            <!-- MongoDB -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-mongodb-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">MongoDB</span>
+            </li>
+            <!-- SQL -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="fa-solid fa-database text-slate-600 text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">SQL</span>
+            </li>
+            <!-- AI APIs -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="fa-solid fa-wand-magic-sparkles text-orange-600 text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">AI APIs</span>
+            </li>
+          </ul>
+
+          <!-- Course details -->
+          <ul class="my-4 space-y-1 text-sm text-slate-700">
+            <li><i class="fa-solid fa-clock w-5 text-slate-500" aria-hidden="true"></i> 30 weeks</li>
+            <li><i class="fa-solid fa-laptop-code w-5 text-slate-500" aria-hidden="true"></i> 10+ projects</li>
+            <li><i class="fa-solid fa-rocket w-5 text-slate-500" aria-hidden="true"></i> Avg CTC: 12 LPA</li>
+          </ul>
+
+          <!-- Buttons: mt-auto pushes them to the bottom, so all cards line up -->
+          <button href="#apply" class="mt-auto rounded-lg py-2.5 text-center text-sm bg-[#F5A623] hover:bg-[#e09516] text-[#0B2545] font-semibold md:text-base cursor-pointer ">Apply for Cohort <i class="fa-solid fa-arrow-right"></i></button>
+          <button href="syllabus.pdf" class="mt-2 rounded-lg border border-slate-300 py-2 text-center text-sm font-semibold md:text-base text-slate-800 hover:bg-slate-50"><i class="fa-regular fa-file-pdf"></i> Syllabus PDF</button>
+        </article>
+
+        <!-- ========== CARD 2 ========== -->
+        <!-- flex flex-col = stack everything top to bottom. hover:-translate-y-1 = lift on mouse over -->
+        <article class="flex flex-col rounded-2xl border border-amber-200 bg-white p-5 shadow-lg transition hover:-translate-y-1 hover:shadow-xl">
+          <!-- Small badge -->
+          <p class="self-start rounded-full bg-amber-100 px-3 py-1 text-xs text-slate-700">Specialized &bull; 24 weeks &bull; Offline lab</p>
+          <!-- Course name and short description -->
+          <h3 class="mt-3 text-lg font-bold text-slate-900">Backend &amp; Cloud Systems Engineering</h3>
+          <p class="mt-2 text-sm text-slate-600">Go deep into server architecture, databases, microservices and AWS cloud.</p>
+
+          <!-- Technology icons: grid-cols-4 = 4 icons in each row -->
+          <ul class="mt-4 grid grid-cols-4 gap-2">
+            <!-- Node.js -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-nodejs-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Node.js</span>
+            </li>
+            <!-- Python -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-python-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Python</span>
+            </li>
+            <!-- PostgreSQL -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-postgresql-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">PostgreSQL</span>
+            </li>
+            <!-- MongoDB -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-mongodb-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">MongoDB</span>
+            </li>
+            <!-- Redis -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-redis-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Redis</span>
+            </li>
+            <!-- Docker -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-docker-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Docker</span>
+            </li>
+            <!-- AWS -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-amazonwebservices-plain-wordmark colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">AWS</span>
+            </li>
+            <!-- CI/CD -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="fa-solid fa-infinity text-blue-600 text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">CI/CD</span>
+            </li>
+          </ul>
+
+          <!-- Course details -->
+          <ul class="my-4 space-y-1 text-sm text-slate-700">
+            <li><i class="fa-solid fa-clock w-5 text-slate-500" aria-hidden="true"></i> 24 weeks</li>
+            <li><i class="fa-solid fa-laptop-code w-5 text-slate-500" aria-hidden="true"></i> 8+ backend projects</li>
+            <li><i class="fa-solid fa-lock w-5 text-slate-500" aria-hidden="true"></i> API security</li>
+          </ul>
+
+          <!-- Buttons: mt-auto pushes them to the bottom, so all cards line up -->
+          <button href="#apply" class="mt-auto rounded-lg py-2.5 text-center text-sm bg-[#F5A623] hover:bg-[#e09516] text-[#0B2545] font-semibold md:text-base cursor-pointer ">Apply for Cohort <i class="fa-solid fa-arrow-right"></i></button>
+          <button href="syllabus.pdf" class="mt-2 rounded-lg border border-slate-300 py-2 text-center text-sm font-semibold text-slate-800 hover:bg-slate-50"><i class="fa-regular fa-file-pdf"></i> Syllabus PDF</button>
+        </article>
+
+        <!-- ========== CARD 3 ========== -->
+        <!-- flex flex-col = stack everything top to bottom. hover:-translate-y-1 = lift on mouse over -->
+        <article class="flex flex-col rounded-2xl border border-amber-200 bg-white p-5 shadow-lg transition hover:-translate-y-1 hover:shadow-xl">
+          <!-- Small badge -->
+          <p class="self-start rounded-full bg-amber-100 px-3 py-1 text-xs text-slate-700">Advanced &bull; 26 weeks &bull; Hybrid/Offline</p>
+          <!-- Course name and short description -->
+          <h3 class="mt-3 text-lg font-bold text-slate-900">Data Science &amp; AI / ML Engineering</h3>
+          <p class="mt-2 text-sm text-slate-600">Build, tune and deploy data-driven solutions and machine learning models.</p>
+
+          <!-- Technology icons: grid-cols-4 = 4 icons in each row -->
+          <ul class="mt-4 grid grid-cols-4 gap-2">
+            <!-- Python -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-python-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Python</span>
+            </li>
+            <!-- Pandas -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-pandas-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Pandas</span>
+            </li>
+            <!-- SQL -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="fa-solid fa-database text-slate-600 text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">SQL</span>
+            </li>
+            <!-- Scikit-Learn -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-scikitlearn-plain colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Scikit-Learn</span>
+            </li>
+            <!-- TensorFlow -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="devicon-tensorflow-original colored text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">TensorFlow</span>
+            </li>
+            <!-- NLP -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="fa-solid fa-comments text-orange-500 text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">NLP</span>
+            </li>
+            <!-- LLM APIs -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="fa-solid fa-brain text-indigo-700 text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">LLM APIs</span>
+            </li>
+            <!-- Data APIs -->
+            <li class="flex flex-col items-center gap-1 rounded-lg border border-slate-200 py-2">
+              <i class="fa-solid fa-chart-line text-blue-600 text-2xl" aria-hidden="true"></i>
+              <span class="text-[10px] text-slate-700">Data APIs</span>
+            </li>
+          </ul>
+
+          <!-- Course details -->
+          <ul class="my-4 space-y-1 text-sm text-slate-700">
+            <li><i class="fa-solid fa-clock w-5 text-slate-500" aria-hidden="true"></i> 26 weeks</li>
+            <li><i class="fa-solid fa-robot w-5 text-slate-500" aria-hidden="true"></i> 6+ ML projects</li>
+            <li><i class="fa-solid fa-diagram-project w-5 text-slate-500" aria-hidden="true"></i> Data pipelines</li>
+          </ul>
+
+          <!-- Buttons: mt-auto pushes them to the bottom, so all cards line up -->
+         <button href="#apply" class="mt-auto rounded-lg py-2.5 text-center text-sm bg-[#F5A623] hover:bg-[#e09516] text-[#0B2545] font-semibold md:text-base cursor-pointer ">Apply for Cohort <i class="fa-solid fa-arrow-right"></i></button>
+          <button href="syllabus.pdf" class="mt-2 rounded-lg border border-slate-300 py-2 text-center text-sm font-semibold text-slate-800 hover:bg-slate-50"><i class="fa-regular fa-file-pdf"></i> Syllabus PDF</button>
+        </article>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
